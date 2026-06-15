@@ -1,0 +1,20 @@
+fun factorial(n) {
+  if (n <= 1) return 1;
+  return n * factorial(n - 1);
+}
+
+fun fib(n) {
+  if (n < 2) return n;
+  return fib(n - 1) + fib(n - 2);
+}
+
+print factorial(5);     // 120
+print fib(10);          // 55
+
+fun greet(name) {
+  return "Hello, " + name + "!";
+}
+print greet("mylang");  // Hello, mylang!
+
+fun noret() { var x = 1; }
+print noret();         

@@ -1,0 +1,8 @@
+var count = 10;
+var name = "world\n\t\"quoted\"";
+fun add(a, b) { return a + b; }
+if (count >= 5 && !false) {
+  print add(count, 3.14) <= 100 || nil;
+}
+var nums = [1, 2, 3];
+nums[0] = count % 4;

@@ -1,0 +1,21 @@
+
+var area = 2 * 3.14 * 10;          
+var label = "x" + "=" + "10";      
+
+if (1 > 2) {                     
+  print "unreachable";
+} else {
+  print label;
+}
+
+while (false) {                   
+  print "never runs";
+}
+
+fun f() {
+  return 1 + 2;                   
+  print "dead code";           
+}
+
+print area;
+print f();
